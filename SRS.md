@@ -1,3 +1,10 @@
+# Software Requirements Specification for BUP Library Booking System
+Prepared by  
+Nurun Nahar (2054901066)  
+Arpa Tasnim (2054901079)  
+Ayesha Noor (2054901091)  
+Sharmin Sultana Nupur (2054901094)
+
 # 1.	Introduction
 ## 1.1	Purpose 
 The main purpose of this document is to illustrate the requirements of the project BUP Library Booking System. The document gives the detailed description of the both functional and non-functional requirements proposed by the client. The purpose of this project is to provide a friendly environment to create booking system for library members of BUP library. It provides different facilities to the users and make the system secure and error free. It reduces labor and provide the same functionalities as of the manual system but with less time wastage and quick response.
