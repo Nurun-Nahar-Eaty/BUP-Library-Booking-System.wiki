@@ -1,9 +1,17 @@
 # Software Requirements Specification for BUP Library Booking System
-Prepared by  
+
+**Prepared by**  
 Nurun Nahar (2054901066)  
 Arpa Tasnim (2054901079)  
 Ayesha Noor (2054901091)  
 Sharmin Sultana Nupur (2054901094)
+
+**Bangladesh University of Professionals,**  
+**Department of ICT(BICE-2020)**   
+**17 August 2022.**
+# Revision History
+
+![rh](https://user-images.githubusercontent.com/71623389/185442962-33b12397-b85a-45fa-a83c-4beb0739b5c0.png)
 
 # 1.	Introduction
 ## 1.1	Purpose 
