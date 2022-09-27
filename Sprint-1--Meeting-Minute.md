@@ -8,15 +8,16 @@
 
 **Decisions**
 
-
-***
+=========
 
 * Finding Initial objectives
 * Actions, working method and project outlook
 * Decide the project backlog
 * Decide the Sprint-1 backlog
 
-***
+**Actions**
+
+=========
 
 1.  Create Trello board of project backlog
 1.  Create GitHub repo
