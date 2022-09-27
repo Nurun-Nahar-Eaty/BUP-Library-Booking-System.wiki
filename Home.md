@@ -1,1 +1,1 @@
-Welcome to the BUPLibrary Booking System Wiki!
+Welcome to the BUP Library Booking System Wiki!
