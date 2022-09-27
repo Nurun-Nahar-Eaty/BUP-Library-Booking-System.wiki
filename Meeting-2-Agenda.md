@@ -1,4 +1,4 @@
-**Date/Location:** 17-September, 2022 on Zoom.
+**Date/Location:** 16-September, 2022 on Google Meet.
 
 **Information Updates/Reminders:**
 
