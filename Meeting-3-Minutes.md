@@ -17,8 +17,8 @@
 
 =========
 
- 1.   Log in using backend
- 1.   Book details, pay fee online, transaction history page 
+ 1.   Login with partial functionality
+ 1.   Book details, pay fine online, transaction history page 
  1.   Admin viewing student details (2) 
  1.   Cart and holding page
 
