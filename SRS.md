@@ -11,7 +11,10 @@ Sharmin Sultana Nupur (2054901094)
 **17 August 2022.**
 # Revision History
 
-![rh](https://user-images.githubusercontent.com/71623389/185442962-33b12397-b85a-45fa-a83c-4beb0739b5c0.png)
+|   **Name**  | **Date** | **Version** |
+|:-----------:|:--------:|:-----------:|
+| Nurun Nahar | 17.08.22 |     1.0     |
+
 
 # 1.	Introduction
 ## 1.1	Purpose 
