@@ -8,5 +8,3 @@
   *  [Sprint-1 Meeting Minute](https://github.com/Nurun-Nahar-Eaty/BUP-Library-Booking-System/wiki/Sprint-1--Meeting-Minute)
   *  [Meeting-2 Agenda](https://github.com/Nurun-Nahar-Eaty/BUP-Library-Booking-System/wiki/Meeting-2-Agenda)
   *  [Meeting-2 Minutes](https://github.com/Nurun-Nahar-Eaty/BUP-Library-Booking-System/wiki/Meeting-2-Minutes)
-  *  [Meeting-3 Minutes](https://github.com/Nurun-Nahar-Eaty/BUP-Library-Booking-System/wiki/Meeting-3-Minutes)
-  *  [Meeting-4 Minutes](https://github.com/Nurun-Nahar-Eaty/BUP-Library-Booking-System/wiki/Meeting-4-Minutes)
